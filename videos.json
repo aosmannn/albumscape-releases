@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20T16:08:22+00:00",
+ "updated": "2026-11-21T15:23:06+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -16,7 +16,7 @@
    "id": null
   },
   "achiote|forestis": {
-   "checked": "2026-10-21",
+   "checked": "2026-11-21",
    "id": null
   },
   "adela|aint in la": {
@@ -80,7 +80,7 @@
    "id": null
   },
   "arco|astragal": {
-   "checked": "2026-10-21",
+   "checked": "2026-11-21",
    "id": null
   },
   "arctic monkeys|do i wanna know": {
@@ -311,6 +311,10 @@
    "checked": "2026-10-31",
    "id": null
   },
+  "darlene love|christmas": {
+   "checked": "2026-11-21",
+   "id": null
+  },
   "dave|raindance": {
    "found": "2026-10-20",
    "id": "SOJpE1KMUbo",
@@ -451,6 +455,10 @@
    "checked": "2026-11-19",
    "id": null
   },
+  "dua lipa|go easy": {
+   "checked": "2026-11-21",
+   "id": null
+  },
   "dua lipa|levitating": {
    "found": "2026-10-25",
    "id": "N000qglmmY0",
@@ -533,6 +541,10 @@
   },
   "ella langley|i cant love you anymore": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "ella langley|loving life again": {
+   "checked": "2026-11-21",
    "id": null
   },
   "ella langley|werent for the wind": {
@@ -668,6 +680,10 @@
    "id": "ddkbVYutRXA",
    "kind": "video",
    "source": "genius"
+  },
+  "fuerza regida|suzuki": {
+   "checked": "2026-11-21",
+   "id": null
   },
   "future|712pm": {
    "found": "2026-10-20",
