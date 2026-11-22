@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21T15:23:06+00:00",
+ "updated": "2026-11-22T15:18:00+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -233,6 +233,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "bruce springsteen|santa claus is comin to town": {
+   "checked": "2026-11-22",
+   "id": null
+  },
   "bryson tiller|dont": {
    "found": "2026-10-20",
    "id": "d7cVLE4SaN0",
@@ -332,6 +336,12 @@
   "deadmau5|ghosts n stuff": {
    "checked": "2026-11-01",
    "id": null
+  },
+  "dean martin|let it snow let it snow let it snow": {
+   "found": "2026-11-22",
+   "id": "Rnil5LyK_B0",
+   "kind": "video",
+   "source": "genius"
   },
   "disco lines|no broke boys": {
    "checked": "2026-10-24",
@@ -565,6 +575,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "elvis presley|blue christmas": {
+   "checked": "2026-11-22",
+   "id": null
+  },
   "esteoeste|sobre las nubes": {
    "checked": "2026-11-07",
    "id": null
@@ -674,6 +688,10 @@
    "id": "eBG7P-K-r1Y",
    "kind": "video",
    "source": "genius"
+  },
+  "frank sinatra|santa claus is comin to town": {
+   "checked": "2026-11-22",
+   "id": null
   },
   "fuerza regida|marlboro rojo": {
    "found": "2026-10-24",
@@ -795,6 +813,10 @@
   },
   "jhene aiko|so good": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "jona lewie|stop the cavalry": {
+   "checked": "2026-11-22",
    "id": null
   },
   "jose feliciano|feliz navidad": {
@@ -926,6 +948,10 @@
    "id": "kPa7bsKwL-c",
    "kind": "video",
    "source": "genius"
+  },
+  "lana del rey|crazy for you": {
+   "checked": "2026-11-22",
+   "id": null
   },
   "latedrift|canyon": {
    "checked": "2026-11-07",
@@ -1143,6 +1169,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "michael buble|holly jolly christmas": {
+   "checked": "2026-11-22",
+   "id": null
+  },
   "michael buble|its beginning to look a lot like christmas": {
    "found": "2026-11-09",
    "id": "0bhsXykXxfg",
@@ -1235,6 +1265,10 @@
   },
   "noah kahan|doors": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "noah kahan|draw you out": {
+   "checked": "2026-11-22",
    "id": null
   },
   "noah kahan|end of august": {
@@ -1581,6 +1615,12 @@
    "checked": "2026-11-07",
    "id": null
   },
+  "slade|merry xmas everybody": {
+   "found": "2026-11-22",
+   "id": "PTslBTBl1X8",
+   "kind": "video",
+   "source": "genius"
+  },
   "sleeptherapy|brown noise loop": {
    "checked": "2026-10-27",
    "id": null
@@ -1868,6 +1908,10 @@
    "id": "V83JR2IoI8k",
    "kind": "video",
    "source": "genius"
+  },
+  "tom petty|christmas all over again": {
+   "checked": "2026-11-22",
+   "id": null
   },
   "travis scott|goosebumps": {
    "found": "2026-10-20",
