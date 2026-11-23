@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22T15:18:00+00:00",
+ "updated": "2026-11-23T19:14:09+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -12,8 +12,10 @@
    "source": "genius"
   },
   "ac dc|thunderstruck": {
-   "checked": "2026-10-24",
-   "id": null
+   "found": "2026-11-23",
+   "id": "v2AC41dglnM",
+   "kind": "video",
+   "source": "genius"
   },
   "achiote|forestis": {
    "checked": "2026-11-21",
@@ -833,6 +835,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "justice|starting from zero": {
+   "found": "2026-11-23",
+   "id": "hYvK824FQK8",
+   "kind": "video",
+   "source": "genius"
+  },
   "justin bieber|beauty and a beat": {
    "found": "2026-10-20",
    "id": "Ys7-6_t7OEQ",
@@ -1251,6 +1259,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "nat king cole|the christmas song": {
+   "found": "2026-11-23",
+   "id": "wKhRnZZ0cJI",
+   "kind": "video",
+   "source": "genius"
+  },
   "nelly furtado|maneater": {
    "found": "2026-10-31",
    "id": "PLolag3YSYU",
@@ -1404,6 +1418,12 @@
   "partynextdoor|somebody loves me": {
    "found": "2026-11-03",
    "id": "7MJxsH9KnQ4",
+   "kind": "video",
+   "source": "genius"
+  },
+  "paul mccartney|wonderful christmastime": {
+   "found": "2026-11-23",
+   "id": "94Ye-3C1FC8",
    "kind": "video",
    "source": "genius"
   },
@@ -1829,6 +1849,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "the beach boys|little saint nick": {
+   "found": "2026-11-23",
+   "id": "xp9rK8FmYog",
+   "kind": "video",
+   "source": "genius"
+  },
   "the citizens of halloween|this is halloween": {
    "checked": "2026-10-25",
    "id": null
@@ -1919,6 +1945,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "travis scott|rhyno": {
+   "checked": "2026-11-23",
+   "id": null
+  },
   "vic mizzy|the addams family main theme": {
    "checked": "2026-11-01",
    "id": null
@@ -1955,6 +1985,20 @@
    "found": "2026-11-01",
    "id": "FxwrLLlQwBw",
    "kind": "video",
+   "source": "genius"
+  },
+  "wizzard|i wish it could be christmas everyday": {
+   "checked": "2026-11-23",
+   "id": null
+  },
+  "yfn lucci|i just realized": {
+   "checked": "2026-11-23",
+   "id": null
+  },
+  "yfn lucci|lakehouse": {
+   "found": "2026-11-23",
+   "id": "vLl7-gFboak",
+   "kind": "visualizer",
    "source": "genius"
   },
   "yoneiu|blissful sleep": {
