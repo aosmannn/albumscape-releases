@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T19:14:09+00:00",
+ "updated": "2026-11-24T18:53:20+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -254,6 +254,12 @@
   "cameron whitcomb|kingdom of fear": {
    "found": "2026-10-20",
    "id": "63k0kNuCPak",
+   "kind": "video",
+   "source": "genius"
+  },
+  "carly rae jepsen|run away with me": {
+   "found": "2026-11-24",
+   "id": "TeccAtqd5K8",
    "kind": "video",
    "source": "genius"
   },
@@ -1937,6 +1943,10 @@
   },
   "tom petty|christmas all over again": {
    "checked": "2026-11-22",
+   "id": null
+  },
+  "travis scott|burn this shit down": {
+   "checked": "2026-11-24",
    "id": null
   },
   "travis scott|goosebumps": {
