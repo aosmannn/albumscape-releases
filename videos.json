@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T17:43:14+00:00",
+ "updated": "2026-11-27T17:27:50+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -245,6 +245,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "burl ives|a holly jolly christmas": {
+   "checked": "2026-11-27",
+   "id": null
+  },
   "calvin harris|one kiss": {
    "found": "2026-10-24",
    "id": "DkeiKbqa02g",
@@ -265,6 +269,38 @@
   },
   "catherine ohara|sallys song": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "cheema y|baba marley": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|brownie": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|g star": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|ghost": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|loa": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|louie v": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|luxury": {
+   "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|pull up": {
+   "checked": "2026-11-27",
    "id": null
   },
   "china anne mcclain|calling all the monsters": {
@@ -500,6 +536,10 @@
    "id": "oJL-lCzEXgI",
    "kind": "video",
    "source": "genius"
+  },
+  "eagles|please come home for christmas": {
+   "checked": "2026-11-27",
+   "id": null
   },
   "eagles|witchy woman": {
    "checked": "2026-11-01",
@@ -825,6 +865,10 @@
   },
   "jona lewie|stop the cavalry": {
    "checked": "2026-11-22",
+   "id": null
+  },
+  "jonas brothers|like its christmas": {
+   "checked": "2026-11-27",
    "id": null
   },
   "jose feliciano|feliz navidad": {
