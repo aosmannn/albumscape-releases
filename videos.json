@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T17:27:50+00:00",
+ "updated": "2026-11-28T16:10:29+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -79,6 +79,10 @@
   },
   "anotr|talk to you": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "anuel aa|sexo nama": {
+   "checked": "2026-11-28",
    "id": null
   },
   "arco|astragal": {
@@ -279,6 +283,10 @@
    "checked": "2026-11-27",
    "id": null
   },
+  "cheema y|customs": {
+   "checked": "2026-11-28",
+   "id": null
+  },
   "cheema y|g star": {
    "checked": "2026-11-27",
    "id": null
@@ -297,6 +305,10 @@
   },
   "cheema y|luxury": {
    "checked": "2026-11-27",
+   "id": null
+  },
+  "cheema y|perfume": {
+   "checked": "2026-11-28",
    "id": null
   },
   "cheema y|pull up": {
@@ -320,6 +332,12 @@
   "chris stapleton|tennessee whiskey": {
    "checked": "2026-11-19",
    "id": null
+  },
+  "chuck berry|run rudolph run": {
+   "found": "2026-11-28",
+   "id": "YiadNVhaGwk",
+   "kind": "video",
+   "source": "genius"
   },
   "classics iv|spooky": {
    "checked": "2026-11-01",
@@ -358,6 +376,12 @@
   "creedence clearwater revival|bad moon rising": {
    "checked": "2026-10-31",
    "id": null
+  },
+  "dan shay|officially christmas": {
+   "found": "2026-11-28",
+   "id": "GqUp5K_sHd0",
+   "kind": "video",
+   "source": "genius"
   },
   "darlene love|christmas": {
    "checked": "2026-11-21",
@@ -412,6 +436,12 @@
   "don toliver|party with the boys": {
    "found": "2026-11-14",
    "id": "fPmllLdiZCQ",
+   "kind": "video",
+   "source": "genius"
+  },
+  "donny hathaway|this christmas": {
+   "found": "2026-11-28",
+   "id": "PhKVSZsRxQM",
    "kind": "video",
    "source": "genius"
   },
@@ -543,6 +573,10 @@
   },
   "eagles|witchy woman": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "eartha kitt|santa baby": {
+   "checked": "2026-11-28",
    "id": null
   },
   "ed ivory|oogie boogies song": {
@@ -737,6 +771,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "frank sinatra|let it snow let it snow let it snow": {
+   "found": "2026-11-28",
+   "id": "sE3uRRFVsmc",
+   "kind": "video",
+   "source": "genius"
+  },
   "frank sinatra|santa claus is comin to town": {
    "checked": "2026-11-22",
    "id": null
@@ -787,6 +827,10 @@
   },
   "future|ya hit": {
    "checked": "2026-11-07",
+   "id": null
+  },
+  "gene autry|frosty the snowman": {
+   "checked": "2026-11-28",
    "id": null
   },
   "gordon lightfoot|the wreck of the edmund fitzgerald": {
@@ -843,6 +887,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "jackson 5|santa claus is coming to town": {
+   "found": "2026-11-28",
+   "id": "HhiUOCo8LYQ",
+   "kind": "video",
+   "source": "genius"
+  },
   "jade|angel of my dreams": {
    "found": "2026-10-21",
    "id": "UEc-oy93lf8",
@@ -861,6 +911,10 @@
   },
   "jhene aiko|so good": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "john williams|carol of the bells": {
+   "checked": "2026-11-28",
    "id": null
   },
   "jona lewie|stop the cavalry": {
@@ -907,6 +961,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "kanye west|out of my mind": {
+   "checked": "2026-11-28",
+   "id": null
+  },
   "karan aujla|ashke": {
    "checked": "2026-11-19",
    "id": null
@@ -934,6 +992,10 @@
    "id": "0KSOMA3QBU0",
    "kind": "video",
    "source": "genius"
+  },
+  "kelly clarkson|santa cant you hear me": {
+   "checked": "2026-11-28",
+   "id": null
   },
   "kelly clarkson|underneath the tree": {
    "found": "2026-11-08",
@@ -1477,6 +1539,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "perry como|its beginning to look a lot like christmas": {
+   "checked": "2026-11-28",
+   "id": null
+  },
   "pinkpantheress|stateside": {
    "found": "2026-11-04",
    "id": "vQ-a4VkeMZE",
@@ -1850,6 +1916,12 @@
   "taylor swift|babylon": {
    "checked": "2026-10-20",
    "id": null
+  },
+  "taylor swift|christmas tree farm": {
+   "found": "2026-11-28",
+   "id": "mN3rDTAdM2o",
+   "kind": "video",
+   "source": "genius"
   },
   "taylor swift|i knew it i knew you": {
    "found": "2026-10-20",
