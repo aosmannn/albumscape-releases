@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:10:29+00:00",
+ "updated": "2026-11-29T16:17:04+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -67,6 +67,10 @@
   },
   "andrew gold|spooky scary skeletons": {
    "checked": "2026-10-30",
+   "id": null
+  },
+  "andy williams|happy holiday the holiday season": {
+   "checked": "2026-11-29",
    "id": null
   },
   "andy williams|its the most wonderful time of the year": {
@@ -209,6 +213,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "bing crosby|white christmas": {
+   "found": "2026-11-29",
+   "id": "v5ryZdpEHqM",
+   "kind": "video",
+   "source": "genius"
+  },
   "blue oyster cult|the reaper": {
    "checked": "2026-11-01",
    "id": null
@@ -219,6 +229,10 @@
   },
   "bobby helms|jingle bell rock": {
    "checked": "2026-11-09",
+   "id": null
+  },
+  "boney m|marys boy child oh my lord": {
+   "checked": "2026-11-29",
    "id": null
   },
   "bow wow wow|i want candy": {
@@ -233,6 +247,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "britney spears|my only wish": {
+   "checked": "2026-11-29",
+   "id": null
+  },
   "britney spears|toxic": {
    "found": "2026-11-01",
    "id": "LOZuxwVk7TU",
@@ -242,6 +260,12 @@
   "bruce springsteen|santa claus is comin to town": {
    "checked": "2026-11-22",
    "id": null
+  },
+  "bryan adams|christmas time": {
+   "found": "2026-11-29",
+   "id": "amk7AiEI43I",
+   "kind": "video",
+   "source": "genius"
   },
   "bryson tiller|dont": {
    "found": "2026-10-20",
@@ -351,6 +375,12 @@
    "checked": "2026-11-19",
    "id": null
   },
+  "coldplay|christmas lights": {
+   "found": "2026-11-29",
+   "id": "z1rYmzQ8C9Q",
+   "kind": "video",
+   "source": "genius"
+  },
   "coldplay|viva la vida": {
    "found": "2026-10-20",
    "id": "dvgZkm1xWPE",
@@ -447,6 +477,10 @@
   },
   "donovan|season of the witch": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "doris day|here comes santa claus": {
+   "checked": "2026-11-29",
    "id": null
   },
   "drake|best i ever had": {
@@ -987,6 +1021,12 @@
    "checked": "2026-10-26",
    "id": null
   },
+  "katy perry|cozy little christmas": {
+   "found": "2026-11-29",
+   "id": "sg8Gk1iXEIs",
+   "kind": "video",
+   "source": "genius"
+  },
   "katy perry|dark horse": {
    "found": "2026-11-01",
    "id": "0KSOMA3QBU0",
@@ -1279,6 +1319,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "mariah carey|christmas": {
+   "checked": "2026-11-29",
+   "id": null
+  },
   "megan thee stallion|thin ice": {
    "checked": "2026-10-26",
    "id": null
@@ -1296,6 +1340,12 @@
   "michael buble|its beginning to look a lot like christmas": {
    "found": "2026-11-09",
    "id": "0bhsXykXxfg",
+   "kind": "video",
+   "source": "genius"
+  },
+  "michael buble|santa claus is coming to town": {
+   "found": "2026-11-29",
+   "id": "SnA52s7qceM",
    "kind": "video",
    "source": "genius"
   },
@@ -1819,6 +1869,10 @@
   },
   "stevie wonder|superstition": {
    "checked": "2026-10-31",
+   "id": null
+  },
+  "stevie wonder|what christmas means to me": {
+   "checked": "2026-11-29",
    "id": null
   },
   "still scapes|ombre": {
