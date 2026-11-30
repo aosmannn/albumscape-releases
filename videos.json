@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:17:04+00:00",
+ "updated": "2026-11-30T20:14:30+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -921,6 +921,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "jackson 5|i saw mommy kissing santa claus": {
+   "found": "2026-11-30",
+   "id": "O89sPooBhyE",
+   "kind": "video",
+   "source": "genius"
+  },
   "jackson 5|santa claus is coming to town": {
    "found": "2026-11-28",
    "id": "HhiUOCo8LYQ",
@@ -1602,6 +1608,12 @@
   "post malone|i had some help": {
    "found": "2026-10-20",
    "id": "4QIZE708gJ4",
+   "kind": "video",
+   "source": "genius"
+  },
+  "pretenders|2000 miles": {
+   "found": "2026-11-30",
+   "id": "AEyGZlBdkaA",
    "kind": "video",
    "source": "genius"
   },
