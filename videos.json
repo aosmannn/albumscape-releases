@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:14:30+00:00",
+ "updated": "2026-12-02T04:27:55+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -613,6 +613,12 @@
    "checked": "2026-11-28",
    "id": null
   },
+  "east 17|stay another day": {
+   "found": "2026-12-02",
+   "id": "-wNhdjoF-6M",
+   "kind": "video",
+   "source": "genius"
+  },
   "ed ivory|oogie boogies song": {
    "checked": "2026-11-01",
    "id": null
@@ -951,6 +957,10 @@
   },
   "jhene aiko|so good": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "john lennon|happy xmas": {
+   "checked": "2026-12-02",
    "id": null
   },
   "john williams|carol of the bells": {
