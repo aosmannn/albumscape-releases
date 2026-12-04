@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:01:45+00:00",
+ "updated": "2026-12-04T15:58:23+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -413,6 +413,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "darlene love|all alone on christmas": {
+   "found": "2026-12-04",
+   "id": "r1uJPGRfO5Y",
+   "kind": "video",
+   "source": "genius"
+  },
   "darlene love|christmas": {
    "checked": "2026-11-21",
    "id": null
@@ -723,6 +729,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "finn askew|music all over her body": {
+   "checked": "2026-12-04",
+   "id": null
+  },
   "fleetwood mac|dreams": {
    "found": "2026-10-20",
    "id": "Y3ywicffOj4",
@@ -871,6 +881,10 @@
   },
   "gene autry|frosty the snowman": {
    "checked": "2026-11-28",
+   "id": null
+  },
+  "gene autry|rudolph the red nosed reindeer": {
+   "checked": "2026-12-04",
    "id": null
   },
   "gordon lightfoot|the wreck of the edmund fitzgerald": {
@@ -1826,6 +1840,12 @@
   "slade|merry xmas everybody": {
    "found": "2026-11-22",
    "id": "PTslBTBl1X8",
+   "kind": "video",
+   "source": "genius"
+  },
+  "slayyyter|brand new chanel": {
+   "found": "2026-12-04",
+   "id": "oQfWa3WQXqg",
    "kind": "video",
    "source": "genius"
   },
