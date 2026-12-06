@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:22:30+00:00",
+ "updated": "2026-12-06T16:22:51+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -104,6 +104,10 @@
    "id": "ma9I9VBKPiw",
    "kind": "video",
    "source": "genius"
+  },
+  "aretha franklin|winter wonderland": {
+   "checked": "2026-12-06",
+   "id": null
   },
   "ariana grande|hate that i made you love me": {
    "found": "2026-10-20",
@@ -213,6 +217,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "bing crosby|mele kalikimaka": {
+   "found": "2026-12-06",
+   "id": "FezVApPddqU",
+   "kind": "video",
+   "source": "genius"
+  },
   "bing crosby|white christmas": {
    "found": "2026-11-29",
    "id": "v5ryZdpEHqM",
@@ -297,6 +307,14 @@
   },
   "catherine ohara|sallys song": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "celine dion|happy xmas": {
+   "checked": "2026-12-06",
+   "id": null
+  },
+  "celine dion|o holy night": {
+   "checked": "2026-12-06",
    "id": null
   },
   "cheema y|baba marley": {
@@ -444,6 +462,12 @@
   "dean martin|let it snow let it snow let it snow": {
    "found": "2026-11-22",
    "id": "Rnil5LyK_B0",
+   "kind": "video",
+   "source": "genius"
+  },
+  "destinys child|8 days of christmas": {
+   "found": "2026-12-06",
+   "id": "MKdndMXIVXw",
    "kind": "video",
    "source": "genius"
   },
@@ -797,6 +821,10 @@
    "checked": "2026-11-22",
    "id": null
   },
+  "emerson|i believe in father christmas": {
+   "checked": "2026-12-06",
+   "id": null
+  },
   "esteoeste|sobre las nubes": {
    "checked": "2026-11-07",
    "id": null
@@ -911,9 +939,21 @@
    "kind": "video",
    "source": "genius"
   },
+  "frank sinatra|have yourself a merry little christmas": {
+   "found": "2026-12-06",
+   "id": "-tJtsKngXJU",
+   "kind": "video",
+   "source": "genius"
+  },
   "frank sinatra|let it snow let it snow let it snow": {
    "found": "2026-11-28",
    "id": "sE3uRRFVsmc",
+   "kind": "video",
+   "source": "genius"
+  },
+  "frank sinatra|mistletoe and holly": {
+   "found": "2026-12-06",
+   "id": "UtSUTIc8TM4",
    "kind": "video",
    "source": "genius"
   },
@@ -992,6 +1032,12 @@
   "gracie abrams|thats so true": {
    "checked": "2026-11-19",
    "id": null
+  },
+  "gwen stefani|you make it feel like christmas": {
+   "found": "2026-12-06",
+   "id": "3ZT9_H4-hbM",
+   "kind": "video",
+   "source": "genius"
   },
   "harry styles|american girls": {
    "found": "2026-10-20",
@@ -1547,6 +1593,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "nat king cole|deck the hall": {
+   "checked": "2026-12-06",
+   "id": null
+  },
   "nat king cole|the christmas song": {
    "found": "2026-11-23",
    "id": "wKhRnZZ0cJI",
@@ -1715,6 +1765,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "perry como|home for the holidays": {
+   "checked": "2026-12-06",
+   "id": null
+  },
   "perry como|its beginning to look a lot like christmas": {
    "checked": "2026-11-28",
    "id": null
@@ -1803,6 +1857,10 @@
   },
   "rod wave|dope girl": {
    "checked": "2026-10-20",
+   "id": null
+  },
+  "sabrina carpenter|buy me presents": {
+   "checked": "2026-12-06",
    "id": null
   },
   "sabrina carpenter|espresso": {
@@ -2176,6 +2234,12 @@
   "the cranberries|zombie": {
    "found": "2026-10-25",
    "id": "6Ejga4kJUts",
+   "kind": "video",
+   "source": "genius"
+  },
+  "the darkness|christmas time": {
+   "found": "2026-12-06",
+   "id": "lrVg1toMzuo",
    "kind": "video",
    "source": "genius"
   },
