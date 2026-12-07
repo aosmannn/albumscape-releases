@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:22:51+00:00",
+ "updated": "2026-12-07T20:45:42+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -366,6 +366,10 @@
    "id": "yn_6LC4loY8",
    "kind": "video",
    "source": "genius"
+  },
+  "chris de burgh|a spaceman came travelling": {
+   "checked": "2026-12-07",
+   "id": null
   },
   "chris rea|driving home for christmas": {
    "checked": "2026-11-15",
@@ -1203,6 +1207,12 @@
    "checked": "2026-11-28",
    "id": null
   },
+  "kelly clarkson|under the mistletoe": {
+   "found": "2026-12-07",
+   "id": "SgxPUe4dQ74",
+   "kind": "video",
+   "source": "genius"
+  },
   "kelly clarkson|underneath the tree": {
    "found": "2026-11-08",
    "id": "EM2Fnp_qnE8",
@@ -1422,6 +1432,12 @@
   "lil wayne|love me": {
    "found": "2026-10-24",
    "id": "KY44zvhWhp4",
+   "kind": "video",
+   "source": "genius"
+  },
+  "lily allen|somewhere only we know": {
+   "found": "2026-12-07",
+   "id": "mer6X7nOY_o",
    "kind": "video",
    "source": "genius"
   },
@@ -2283,6 +2299,10 @@
   },
   "the searchers|love potion no 9": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "the waitresses|christmas wrapping": {
+   "checked": "2026-12-07",
    "id": null
   },
   "the weeknd|blinding lights": {
