@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:29:37+00:00",
+ "updated": "2026-12-12T23:05:40+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -226,6 +226,12 @@
   "bing crosby|white christmas": {
    "found": "2026-11-29",
    "id": "v5ryZdpEHqM",
+   "kind": "video",
+   "source": "genius"
+  },
+  "bing crosby|winter wonderland": {
+   "found": "2026-12-12",
+   "id": "GP5_dJUd3BY",
    "kind": "video",
    "source": "genius"
   },
@@ -1017,6 +1023,10 @@
    "checked": "2026-11-28",
    "id": null
   },
+  "gene autry|here comes santa claus": {
+   "checked": "2026-12-12",
+   "id": null
+  },
   "gene autry|rudolph the red nosed reindeer": {
    "checked": "2026-12-04",
    "id": null
@@ -1140,6 +1150,12 @@
   "justice|flower in a hurricane": {
    "found": "2026-10-31",
    "id": "5dPwBWvmcbQ",
+   "kind": "video",
+   "source": "genius"
+  },
+  "justice|my only vice": {
+   "found": "2026-12-12",
+   "id": "8HbTVEnDTAU",
    "kind": "video",
    "source": "genius"
   },
@@ -1271,6 +1287,12 @@
    "found": "2026-10-20",
    "id": "X9MDdMhcZVU",
    "kind": "visualizer",
+   "source": "genius"
+  },
+  "kylie minogue|xmas": {
+   "found": "2026-12-12",
+   "id": "3B5Zcou91yA",
+   "kind": "video",
    "source": "genius"
   },
   "lady gaga|abracadabra": {
@@ -1619,6 +1641,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "navaan sandhu|stt": {
+   "checked": "2026-12-12",
+   "id": null
+  },
   "nelly furtado|maneater": {
    "found": "2026-10-31",
    "id": "PLolag3YSYU",
@@ -1778,6 +1804,12 @@
   "paul mccartney|wonderful christmastime": {
    "found": "2026-11-23",
    "id": "94Ye-3C1FC8",
+   "kind": "video",
+   "source": "genius"
+  },
+  "pentatonix|god rest ye merry gentlemen": {
+   "found": "2026-12-12",
+   "id": "ku7ohU1IGls",
    "kind": "video",
    "source": "genius"
   },
