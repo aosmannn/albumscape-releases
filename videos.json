@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:05:40+00:00",
+ "updated": "2026-12-13T22:50:26+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -363,6 +363,10 @@
    "checked": "2026-11-27",
    "id": null
   },
+  "cher|dj play a christmas song": {
+   "checked": "2026-12-13",
+   "id": null
+  },
   "china anne mcclain|calling all the monsters": {
    "checked": "2026-11-01",
    "id": null
@@ -393,6 +397,10 @@
   },
   "classics iv|spooky": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "cliff richard|mistletoe wine": {
+   "checked": "2026-12-13",
    "id": null
   },
   "cloonee|good girl": {
@@ -1031,6 +1039,10 @@
    "checked": "2026-12-04",
    "id": null
   },
+  "gene autry|up on the house top": {
+   "checked": "2026-12-13",
+   "id": null
+  },
   "gordon lightfoot|the wreck of the edmund fitzgerald": {
    "checked": "2026-11-11",
    "id": null
@@ -1139,6 +1151,12 @@
    "checked": "2026-11-27",
    "id": null
   },
+  "joni mitchell|river": {
+   "found": "2026-12-13",
+   "id": "OLHxxBTl71I",
+   "kind": "video",
+   "source": "genius"
+  },
   "jose feliciano|feliz navidad": {
    "checked": "2026-11-15",
    "id": null
@@ -1180,6 +1198,10 @@
    "id": "LUjn3RpkcKY",
    "kind": "video",
    "source": "genius"
+  },
+  "kacey musgraves|rudolph the red nosed reindeer": {
+   "checked": "2026-12-13",
+   "id": null
   },
   "kanye west|out of my mind": {
    "checked": "2026-11-28",
@@ -1314,6 +1336,12 @@
   "latedrift|canyon": {
    "checked": "2026-11-07",
    "id": null
+  },
+  "laufey|santa baby": {
+   "found": "2026-12-13",
+   "id": "6_SsGMeJIHk",
+   "kind": "video",
+   "source": "genius"
   },
   "leona lewis|one more sleep": {
    "found": "2026-11-12",
@@ -1813,6 +1841,18 @@
    "kind": "video",
    "source": "genius"
   },
+  "pentatonix|hallelujah": {
+   "found": "2026-12-13",
+   "id": "LRP8d7hhpoQ",
+   "kind": "video",
+   "source": "genius"
+  },
+  "perrie|christmas magic": {
+   "found": "2026-12-13",
+   "id": "_iLAfx0HDgo",
+   "kind": "video",
+   "source": "genius"
+  },
   "perry como|home for the holidays": {
    "checked": "2026-12-06",
    "id": null
@@ -1937,6 +1977,10 @@
   },
   "santana|evil ways": {
    "checked": "2026-11-01",
+   "id": null
+  },
+  "sarah mclachlan|song for a winters night": {
+   "checked": "2026-12-13",
    "id": null
   },
   "screamin jay hawkins|i put a spell on you": {
@@ -2116,6 +2160,10 @@
    "id": "tY8B0uQpwZs",
    "kind": "video",
    "source": "genius"
+  },
+  "stevie wonder|someday at christmas": {
+   "checked": "2026-12-13",
+   "id": null
   },
   "stevie wonder|superstition": {
    "checked": "2026-10-31",
@@ -2329,6 +2377,10 @@
    "checked": "2026-10-31",
    "id": null
   },
+  "the ronettes|frosty the snowman": {
+   "checked": "2026-12-13",
+   "id": null
+  },
   "the ronettes|sleigh ride": {
    "found": "2026-11-14",
    "id": "DkXIJe8CaIc",
@@ -2375,6 +2427,10 @@
    "checked": "2026-11-22",
    "id": null
   },
+  "tony bennett|silver bells": {
+   "checked": "2026-12-13",
+   "id": null
+  },
   "travis scott|burn this shit down": {
    "checked": "2026-11-24",
    "id": null
@@ -2419,6 +2475,10 @@
   },
   "white noise|white noise for babies": {
    "checked": "2026-11-20",
+   "id": null
+  },
+  "whitney houston|do you hear what i hear": {
+   "checked": "2026-12-13",
    "id": null
   },
   "whodini|freaks come out at night": {
