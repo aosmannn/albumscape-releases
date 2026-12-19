@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:50:50+00:00",
+ "updated": "2026-12-19T13:14:59+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -26,7 +26,7 @@
    "id": null
   },
   "adela|nicole kidman": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "alex warren|fever dream": {
@@ -38,6 +38,12 @@
   "alex warren|ordinary": {
    "found": "2026-10-20",
    "id": "u2ah9tWTkmk",
+   "kind": "video",
+   "source": "genius"
+  },
+  "alexandra burke|hallelujah": {
+   "found": "2026-12-19",
+   "id": "aplWTXEcY70",
    "kind": "video",
    "source": "genius"
   },
@@ -386,7 +392,7 @@
    "id": null
   },
   "chris stapleton|tennessee whiskey": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "chuck berry|run rudolph run": {
@@ -408,7 +414,7 @@
    "id": null
   },
   "cody johnson|take me back": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "coldplay|christmas lights": {
@@ -622,7 +628,7 @@
    "id": null
   },
   "drake|best i ever had": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "drake|cold shoulder": {
@@ -670,7 +676,7 @@
    "source": "genius"
   },
   "drake|marvins room": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "drake|money in the grave": {
@@ -708,7 +714,7 @@
    "source": "genius"
   },
   "drake|wants and needs": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "dua lipa|go easy": {
@@ -810,7 +816,7 @@
    "source": "genius"
   },
   "ella langley|i cant love you anymore": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "ella langley|loving life again": {
@@ -996,11 +1002,11 @@
    "source": "genius"
   },
   "future|im dat n a": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "future|like me": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "future|like that": {
@@ -1008,7 +1014,7 @@
    "id": null
   },
   "future|march madness": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "future|stick talk": {
@@ -1084,7 +1090,7 @@
    "source": "genius"
   },
   "hugel|movin to the sun": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "huntr|golden": {
@@ -1122,8 +1128,10 @@
    "source": "genius"
   },
   "jamie miller|babydoll": {
-   "checked": "2026-11-19",
-   "id": null
+   "found": "2026-12-19",
+   "id": "HQoB61gvVOw",
+   "kind": "video",
+   "source": "genius"
   },
   "jeezy|leave you alone": {
    "found": "2026-11-06",
@@ -1131,8 +1139,18 @@
    "kind": "video",
    "source": "genius"
   },
+  "jeezy|pledge allegiance": {
+   "found": "2026-12-19",
+   "id": "jc8Vi11Pn2E",
+   "kind": "visualizer",
+   "source": "genius"
+  },
   "jhene aiko|so good": {
    "checked": "2026-11-19",
+   "id": null
+  },
+  "john legend|baby its cold outside": {
+   "checked": "2026-12-19",
    "id": null
   },
   "john lennon|happy xmas": {
@@ -1241,6 +1259,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "kelly clarkson|all i want for christmas is you": {
+   "checked": "2026-12-19",
+   "id": null
+  },
   "kelly clarkson|santa cant you hear me": {
    "checked": "2026-11-28",
    "id": null
@@ -1302,7 +1324,7 @@
    "id": null
   },
   "kodak black|no flockin": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "koe wetzel|jaded": {
@@ -1430,7 +1452,7 @@
    "id": null
   },
   "lil baby|low down": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "lil baby|mr do something": {
@@ -1555,6 +1577,12 @@
    "checked": "2026-11-29",
    "id": null
   },
+  "mariah carey|oh santa": {
+   "found": "2026-12-19",
+   "id": "G2bx3FzgJ6o",
+   "kind": "video",
+   "source": "genius"
+  },
   "megan thee stallion|thin ice": {
    "checked": "2026-10-26",
    "id": null
@@ -1568,6 +1596,12 @@
   "michael buble|holly jolly christmas": {
    "checked": "2026-11-22",
    "id": null
+  },
+  "michael buble|ill be home for christmas": {
+   "found": "2026-12-19",
+   "id": "0yhI35F2NB0",
+   "kind": "video",
+   "source": "genius"
   },
   "michael buble|its beginning to look a lot like christmas": {
    "found": "2026-11-09",
@@ -1612,7 +1646,7 @@
    "id": null
   },
   "morgan wallen|been by now": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "morgan wallen|cowgirls": {
@@ -1620,11 +1654,11 @@
    "id": null
   },
   "morgan wallen|dont we": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "morgan wallen|im the problem": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "morgan wallen|just in case": {
@@ -1632,11 +1666,11 @@
    "id": null
   },
   "morgan wallen|last night": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "morgan wallen|last thing you need": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "morgan wallen|thinkin bout me": {
@@ -1648,7 +1682,7 @@
    "id": null
   },
   "morgan wallen|what i want": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "morgan wallen|you proof": {
@@ -1702,7 +1736,7 @@
    "id": null
   },
   "noah kahan|orbiter": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "noah kahan|stick season": {
@@ -1718,7 +1752,7 @@
    "source": "genius"
   },
   "noah kahan|willing and able": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "oasis|dont look back in anger": {
@@ -1738,7 +1772,7 @@
    "id": null
   },
   "olivia dean|a couple minutes": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "olivia dean|baby steps": {
@@ -1855,6 +1889,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "pentatonix|little drummer boy": {
+   "found": "2026-12-19",
+   "id": "qJ_MGWio-vc",
+   "kind": "video",
+   "source": "genius"
+  },
   "perrie|christmas magic": {
    "found": "2026-12-13",
    "id": "_iLAfx0HDgo",
@@ -1888,7 +1928,7 @@
    "source": "genius"
   },
   "prospa|free your mind": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "radiohead|creep": {
@@ -1980,6 +2020,12 @@
   "sam fender|you cant always get what you want": {
    "found": "2026-11-06",
    "id": "qVbu5FLCvd0",
+   "kind": "video",
+   "source": "genius"
+  },
+  "sam ryder|youre christmas to me": {
+   "found": "2026-12-19",
+   "id": "GhRJJ0PEXVc",
    "kind": "video",
    "source": "genius"
   },
@@ -2148,7 +2194,7 @@
    "id": null
   },
   "stella lefty|boston": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "steve lacy|nothing": {
@@ -2196,11 +2242,11 @@
    "source": "genius"
   },
   "summer walker|girls need love": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "sza|30 for 30": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "sza|broken clocks": {
@@ -2354,7 +2400,7 @@
    "source": "genius"
   },
   "the goo goo dolls|iris": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "the killers|mr brightside": {
@@ -2457,6 +2503,10 @@
    "checked": "2026-11-01",
    "id": null
   },
+  "vince guaraldi trio|christmas time is here": {
+   "checked": "2026-12-19",
+   "id": null
+  },
   "warren zevon|werewolves of london": {
    "found": "2026-11-01",
    "id": "qae25976UgA",
@@ -2470,7 +2520,7 @@
    "source": "genius"
   },
   "whiskey myers|broken window serenade": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "white noise for babies|clean white noise loopable with no fade": {
@@ -2536,7 +2586,7 @@
    "source": "genius"
   },
   "youngboy never broke again|now who": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "youngboy never broke again|untouchable": {
@@ -2552,7 +2602,7 @@
    "source": "genius"
   },
   "youngboy never broke again|vette motors": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "zach bryan|28": {
@@ -2588,7 +2638,7 @@
    "id": null
   },
   "zach bryan|lies": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "zach bryan|lodi when": {
@@ -2618,7 +2668,7 @@
    "id": null
   },
   "zach bryan|something in the orange": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-19",
    "id": null
   },
   "zach bryan|youll get by": {
