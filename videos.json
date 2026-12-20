@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:14:59+00:00",
+ "updated": "2026-12-20T13:17:26+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -223,11 +223,19 @@
    "kind": "video",
    "source": "genius"
   },
+  "bing crosby|jingle bells": {
+   "checked": "2026-12-20",
+   "id": null
+  },
   "bing crosby|mele kalikimaka": {
    "found": "2026-12-06",
    "id": "FezVApPddqU",
    "kind": "video",
    "source": "genius"
+  },
+  "bing crosby|peace on earth the little drummer boy": {
+   "checked": "2026-12-20",
+   "id": null
   },
   "bing crosby|white christmas": {
    "found": "2026-11-29",
@@ -454,6 +462,10 @@
    "id": "GqUp5K_sHd0",
    "kind": "video",
    "source": "genius"
+  },
+  "darlene love|a marshmallow world": {
+   "checked": "2026-12-20",
+   "id": null
   },
   "darlene love|all alone on christmas": {
    "found": "2026-12-04",
@@ -969,6 +981,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "frank sinatra|jingle bells": {
+   "found": "2026-12-20",
+   "id": "hLf0-lro8X8",
+   "kind": "video",
+   "source": "genius"
+  },
   "frank sinatra|let it snow let it snow let it snow": {
    "found": "2026-11-28",
    "id": "sE3uRRFVsmc",
@@ -1146,7 +1164,7 @@
    "source": "genius"
   },
   "jhene aiko|so good": {
-   "checked": "2026-11-19",
+   "checked": "2026-12-20",
    "id": null
   },
   "john legend|baby its cold outside": {
@@ -1159,6 +1177,10 @@
   },
   "john williams|carol of the bells": {
    "checked": "2026-11-28",
+   "id": null
+  },
+  "johnny mathis|when a child is born": {
+   "checked": "2026-12-20",
    "id": null
   },
   "jona lewie|stop the cavalry": {
@@ -1181,6 +1203,10 @@
   },
   "journey|dont stop believin": {
    "checked": "2026-10-25",
+   "id": null
+  },
+  "judy garland|have yourself a merry little christmas": {
+   "checked": "2026-12-20",
    "id": null
   },
   "justice|flower in a hurricane": {
@@ -1262,6 +1288,12 @@
   "kelly clarkson|all i want for christmas is you": {
    "checked": "2026-12-19",
    "id": null
+  },
+  "kelly clarkson|my favorite things": {
+   "found": "2026-12-20",
+   "id": "MGoDiaHAQgA",
+   "kind": "video",
+   "source": "genius"
   },
   "kelly clarkson|santa cant you hear me": {
    "checked": "2026-11-28",
@@ -1892,6 +1924,12 @@
   "pentatonix|little drummer boy": {
    "found": "2026-12-19",
    "id": "qJ_MGWio-vc",
+   "kind": "video",
+   "source": "genius"
+  },
+  "pentatonix|mary did you know": {
+   "found": "2026-12-20",
+   "id": "ifCWN5pJGIE",
    "kind": "video",
    "source": "genius"
   },
@@ -2532,7 +2570,7 @@
    "id": null
   },
   "white noise|white noise for babies": {
-   "checked": "2026-11-20",
+   "checked": "2026-12-20",
    "id": null
   },
   "whitney houston|do you hear what i hear": {
@@ -2578,6 +2616,12 @@
   "young thug|digits": {
    "checked": "2026-10-24",
    "id": null
+  },
+  "youngboy never broke again|exit": {
+   "found": "2026-12-20",
+   "id": "mSeXTKI8Dzs",
+   "kind": "video",
+   "source": "genius"
   },
   "youngboy never broke again|kacey talk": {
    "found": "2026-10-20",
