@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:59:18+00:00",
+ "updated": "2026-12-23T14:52:50+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -1176,6 +1176,12 @@
   "john legend|baby its cold outside": {
    "checked": "2026-12-19",
    "id": null
+  },
+  "john legend|what christmas means to me": {
+   "found": "2026-12-23",
+   "id": "jJN_VX-_bdc",
+   "kind": "video",
+   "source": "genius"
   },
   "john lennon|happy xmas": {
    "checked": "2026-12-02",
@@ -2594,7 +2600,7 @@
    "source": "genius"
   },
   "wizzard|i wish it could be christmas everyday": {
-   "checked": "2026-11-23",
+   "checked": "2026-12-23",
    "id": null
   },
   "yfn lucci|i just realized": {
