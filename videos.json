@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:52:50+00:00",
+ "updated": "2026-12-24T14:50:20+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -148,6 +148,10 @@
    "id": "ZqgKKbg2Ja8",
    "kind": "video",
    "source": "genius"
+  },
+  "ava max|1 wish": {
+   "checked": "2026-12-24",
+   "id": null
   },
   "ava max|sweet but psycho": {
    "found": "2026-11-01",
@@ -847,6 +851,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "elmo|grandma got run over by a reindeer": {
+   "checked": "2026-12-24",
+   "id": null
+  },
   "elton john|rocket man": {
    "found": "2026-11-07",
    "id": "DtVBCG6ThDk",
@@ -1009,6 +1017,10 @@
    "checked": "2026-12-22",
    "id": null
   },
+  "frankie goes to hollywood|the power of love": {
+   "checked": "2026-12-24",
+   "id": null
+  },
   "fuerza regida|marlboro rojo": {
    "found": "2026-10-24",
    "id": "ddkbVYutRXA",
@@ -1057,6 +1069,10 @@
    "checked": "2026-11-07",
    "id": null
   },
+  "gabby barrett|the first noel": {
+   "checked": "2026-12-24",
+   "id": null
+  },
   "gene autry|frosty the snowman": {
    "checked": "2026-11-28",
    "id": null
@@ -1089,6 +1105,12 @@
    "checked": "2026-11-19",
    "id": null
   },
+  "greg lake|i believe in father christmas": {
+   "found": "2026-12-24",
+   "id": "yfY4b1NszpY",
+   "kind": "video",
+   "source": "genius"
+  },
   "gwen stefani|you make it feel like christmas": {
    "found": "2026-12-06",
    "id": "3ZT9_H4-hbM",
@@ -1120,6 +1142,12 @@
   "huntr|golden": {
    "checked": "2026-11-19",
    "id": null
+  },
+  "ingrid michaelson|rockin around the christmas tree": {
+   "found": "2026-12-24",
+   "id": "7mKRN79ter8",
+   "kind": "video",
+   "source": "genius"
   },
   "inxs|devil inside": {
    "found": "2026-11-01",
@@ -1211,6 +1239,10 @@
   },
   "jose feliciano|feliz navidad": {
    "checked": "2026-12-15",
+   "id": null
+  },
+  "josh groban|believe": {
+   "checked": "2026-12-24",
    "id": null
   },
   "journey|dont stop believin": {
@@ -1637,6 +1669,14 @@
    "kind": "video",
    "source": "genius"
   },
+  "michael buble|christmas": {
+   "checked": "2026-12-24",
+   "id": null
+  },
+  "michael buble|have yourself a merry little christmas": {
+   "checked": "2026-12-24",
+   "id": null
+  },
   "michael buble|holly jolly christmas": {
    "checked": "2026-12-22",
    "id": null
@@ -1798,6 +1838,12 @@
   "noah kahan|willing and able": {
    "checked": "2026-12-19",
    "id": null
+  },
+  "nsync|merry christmas happy holidays": {
+   "found": "2026-12-24",
+   "id": "wKj92352UAE",
+   "kind": "video",
+   "source": "genius"
   },
   "oasis|dont look back in anger": {
    "found": "2026-10-20",
@@ -2047,6 +2093,10 @@
   },
   "rod wave|dope girl": {
    "checked": "2026-10-20",
+   "id": null
+  },
+  "sabrina carpenter|a nonsense christmas": {
+   "checked": "2026-12-24",
    "id": null
   },
   "sabrina carpenter|buy me presents": {
@@ -2535,6 +2585,10 @@
    "checked": "2026-12-22",
    "id": null
   },
+  "tony bennett|my favourite things": {
+   "checked": "2026-12-24",
+   "id": null
+  },
   "tony bennett|silver bells": {
    "checked": "2026-12-13",
    "id": null
@@ -2551,6 +2605,10 @@
   },
   "travis scott|rhyno": {
    "checked": "2026-11-23",
+   "id": null
+  },
+  "tyler|youre a mean one mr grinch": {
+   "checked": "2026-12-24",
    "id": null
   },
   "vic mizzy|the addams family main theme": {
