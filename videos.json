@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:50:20+00:00",
+ "updated": "2026-12-25T14:46:27+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -291,6 +291,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "bruce springsteen|merry christmas baby": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "bruce springsteen|santa claus is comin to town": {
    "checked": "2026-12-22",
    "id": null
@@ -505,6 +509,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "dean martin|silver bells": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "destinys child|8 days of christmas": {
    "found": "2026-12-06",
    "id": "MKdndMXIVXw",
@@ -526,6 +534,10 @@
    "id": "fyaI4-5849w",
    "kind": "video",
    "source": "genius"
+  },
+  "dolly parton|i saw mommy kissing santa claus": {
+   "checked": "2026-12-25",
+   "id": null
   },
   "don toliver|100 000 000": {
    "found": "2026-12-05",
@@ -825,6 +837,14 @@
    "kind": "video",
    "source": "genius"
   },
+  "ella fitzgerald|baby its cold outside": {
+   "checked": "2026-12-25",
+   "id": null
+  },
+  "ella fitzgerald|medley we three kings of orient are o little town of bethlehem": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "ella langley|be her": {
    "found": "2026-10-20",
    "id": "Dg47eNL_Usw",
@@ -855,6 +875,12 @@
    "checked": "2026-12-24",
    "id": null
   },
+  "elton john|hold me closer": {
+   "found": "2026-12-25",
+   "id": "qExVlz3zb0k",
+   "kind": "video",
+   "source": "genius"
+  },
   "elton john|rocket man": {
    "found": "2026-11-07",
    "id": "DtVBCG6ThDk",
@@ -873,6 +899,10 @@
   },
   "emerson|i believe in father christmas": {
    "checked": "2026-12-06",
+   "id": null
+  },
+  "empress of|frosty the snowman": {
+   "checked": "2026-12-25",
    "id": null
   },
   "esteoeste|sobre las nubes": {
@@ -989,6 +1019,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "for king|little drummer boy": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "frank sinatra|have yourself a merry little christmas": {
    "found": "2026-12-06",
    "id": "-tJtsKngXJU",
@@ -1015,6 +1049,10 @@
   },
   "frank sinatra|santa claus is comin to town": {
    "checked": "2026-12-22",
+   "id": null
+  },
+  "frank sinatra|we wish you the merriest": {
+   "checked": "2026-12-25",
    "id": null
   },
   "frankie goes to hollywood|the power of love": {
@@ -1161,6 +1199,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "jackson 5|frosty the snowman": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "jackson 5|i saw mommy kissing santa claus": {
    "found": "2026-11-30",
    "id": "O89sPooBhyE",
@@ -1286,6 +1328,10 @@
    "id": "LUjn3RpkcKY",
    "kind": "video",
    "source": "genius"
+  },
+  "kacey musgraves|i want a hippopotamus for christmas": {
+   "checked": "2026-12-25",
+   "id": null
   },
   "kacey musgraves|rudolph the red nosed reindeer": {
    "checked": "2026-12-13",
@@ -1693,11 +1739,19 @@
    "kind": "video",
    "source": "genius"
   },
+  "michael buble|jingle bells": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "michael buble|santa claus is coming to town": {
    "found": "2026-11-29",
    "id": "SnA52s7qceM",
    "kind": "video",
    "source": "genius"
+  },
+  "michael buble|silver bells": {
+   "checked": "2026-12-25",
+   "id": null
   },
   "michael jackson|beat it": {
    "found": "2026-10-31",
@@ -1887,6 +1941,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "olivia dean|the christmas song": {
+   "found": "2026-12-25",
+   "id": "elD9V0Fd7gE",
+   "kind": "video",
+   "source": "genius"
+  },
   "olivia rodrigo|cigarette smoke": {
    "checked": "2026-12-18",
    "id": null
@@ -2009,6 +2069,10 @@
    "checked": "2026-11-28",
    "id": null
   },
+  "perry como|the twelve days of christmas": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "pinkpantheress|stateside": {
    "found": "2026-11-04",
    "id": "vQ-a4VkeMZE",
@@ -2029,6 +2093,10 @@
   },
   "prospa|free your mind": {
    "checked": "2026-12-19",
+   "id": null
+  },
+  "queen|thank god its christmas": {
+   "checked": "2026-12-25",
    "id": null
   },
   "radiohead|creep": {
@@ -2106,6 +2174,12 @@
   "sabrina carpenter|espresso": {
    "found": "2026-10-25",
    "id": "eVli-tstM5E",
+   "kind": "video",
+   "source": "genius"
+  },
+  "sabrina carpenter|santa doesnt know you like i do": {
+   "found": "2026-12-25",
+   "id": "ZWzpFdr-KDw",
    "kind": "video",
    "source": "genius"
   },
@@ -2497,6 +2571,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "the crystals|rudolph the red nosed reindeer": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "the darkness|christmas time": {
    "found": "2026-12-06",
    "id": "lrVg1toMzuo",
@@ -2549,6 +2627,10 @@
    "checked": "2026-11-01",
    "id": null
   },
+  "the temptations|silent night": {
+   "checked": "2026-12-25",
+   "id": null
+  },
   "the waitresses|christmas wrapping": {
    "checked": "2026-12-07",
    "id": null
@@ -2591,6 +2673,10 @@
   },
   "tony bennett|silver bells": {
    "checked": "2026-12-13",
+   "id": null
+  },
+  "trans siberian orchestra|christmas sarajevo 12 24": {
+   "checked": "2026-12-25",
    "id": null
   },
   "travis scott|burn this shit down": {
