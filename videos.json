@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:46:27+00:00",
+ "updated": "2026-12-26T14:10:13+00:00",
  "videos": {
   "a s kullar|3 times": {
    "checked": "2026-11-03",
@@ -275,6 +275,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "boyz ii men|let it snow": {
+   "found": "2026-12-26",
+   "id": "k4s1wSCvs8k",
+   "kind": "video",
+   "source": "genius"
+  },
   "brenda lee|rockin around the christmas tree": {
    "found": "2026-11-14",
    "id": "TFsZy9t-qDc",
@@ -393,6 +399,12 @@
    "checked": "2026-11-01",
    "id": null
   },
+  "chris brown|this christmas": {
+   "found": "2026-12-26",
+   "id": "b9XNyeeJZ2k",
+   "kind": "video",
+   "source": "genius"
+  },
   "chris brown|yo": {
    "found": "2026-11-14",
    "id": "yn_6LC4loY8",
@@ -507,6 +519,12 @@
    "found": "2026-11-22",
    "id": "Rnil5LyK_B0",
    "kind": "video",
+   "source": "genius"
+  },
+  "dean martin|rudolph the red nosed reindeer": {
+   "found": "2026-12-26",
+   "id": "M47xvJE6GAg",
+   "kind": "visualizer",
    "source": "genius"
   },
   "dean martin|silver bells": {
@@ -845,6 +863,10 @@
    "checked": "2026-12-25",
    "id": null
   },
+  "ella fitzgerald|sleigh ride": {
+   "checked": "2026-12-26",
+   "id": null
+  },
   "ella langley|be her": {
    "found": "2026-10-20",
    "id": "Dg47eNL_Usw",
@@ -1148,6 +1170,10 @@
    "id": "yfY4b1NszpY",
    "kind": "video",
    "source": "genius"
+  },
+  "guy lombardo|auld lang syne": {
+   "checked": "2026-12-26",
+   "id": null
   },
   "gwen stefani|you make it feel like christmas": {
    "found": "2026-12-06",
@@ -1635,6 +1661,12 @@
    "kind": "video",
    "source": "genius"
   },
+  "lisa|christmas came early": {
+   "found": "2026-12-26",
+   "id": "DJ4v8fUcTvA",
+   "kind": "visualizer",
+   "source": "genius"
+  },
   "luke combs|be by you": {
    "checked": "2026-11-19",
    "id": null
@@ -1715,6 +1747,10 @@
    "kind": "video",
    "source": "genius"
   },
+  "michael buble|all i want for christmas is you": {
+   "checked": "2026-12-26",
+   "id": null
+  },
   "michael buble|christmas": {
    "checked": "2026-12-24",
    "id": null
@@ -1743,6 +1779,12 @@
    "checked": "2026-12-25",
    "id": null
   },
+  "michael buble|santa baby": {
+   "found": "2026-12-26",
+   "id": "JnOLam2AwXY",
+   "kind": "video",
+   "source": "genius"
+  },
   "michael buble|santa claus is coming to town": {
    "found": "2026-11-29",
    "id": "SnA52s7qceM",
@@ -1751,6 +1793,10 @@
   },
   "michael buble|silver bells": {
    "checked": "2026-12-25",
+   "id": null
+  },
+  "michael buble|white christmas": {
+   "checked": "2026-12-26",
    "id": null
   },
   "michael jackson|beat it": {
@@ -2163,6 +2209,12 @@
    "checked": "2026-10-20",
    "id": null
   },
+  "s club|never had a dream come true": {
+   "found": "2026-12-26",
+   "id": "WB9_sf6oV1o",
+   "kind": "video",
+   "source": "genius"
+  },
   "sabrina carpenter|a nonsense christmas": {
    "checked": "2026-12-24",
    "id": null
@@ -2254,6 +2306,12 @@
   "shubh|never left": {
    "found": "2026-11-17",
    "id": "zdz8swOQUqw",
+   "kind": "video",
+   "source": "genius"
+  },
+  "sia|candy cane lane": {
+   "found": "2026-12-26",
+   "id": "ElmsIGT85tI",
    "kind": "video",
    "source": "genius"
   },
@@ -2703,6 +2761,14 @@
   },
   "vince guaraldi trio|christmas time is here": {
    "checked": "2026-12-19",
+   "id": null
+  },
+  "vince guaraldi trio|greensleeves": {
+   "checked": "2026-12-26",
+   "id": null
+  },
+  "vince guaraldi trio|o tannenbaum": {
+   "checked": "2026-12-26",
    "id": null
   },
   "warren zevon|werewolves of london": {
